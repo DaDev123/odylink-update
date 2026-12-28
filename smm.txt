@@ -1,0 +1,20 @@
+2 2026-12-28
+138762 76034e4e romfs/CustomAudio/BombExplode.mp3
+8944 10ab4895 romfs/LayoutData/FreezeTagChaserSlot.szs
+132316 fb47ac9f romfs/LayoutData/FreezeTagIcon.szs
+15928 3c646921 romfs/LayoutData/FreezeTagRunnerSlot.szs
+21048 d4218dca romfs/LayoutData/GameModePlayerSlot.szs
+12296 96a08339 romfs/LayoutData/HideAndSeekIcon.szs
+176296 116ea410 romfs/LayoutData/HotPotatoIcon.szs
+9052 f906abf6 romfs/LayoutData/HotPotatoPlayerList.szs
+14924 6e322189 romfs/LayoutData/SardineIcon.szs
+9016 d4b1cf90 romfs/LayoutData/ShineThiefChaserSlot.szs
+432044 73d60578 romfs/LayoutData/ShineThiefIcon.szs
+293016 a03dce0c romfs/LayoutData/ShineThiefRunnerSlot.szs
+772993 9682864c romfs/LayoutData.zip
+396724 5bac2bcf romfs/ObjectData/BombHei.szs
+982276 44b5b588 romfs/ObjectData/FreezePlayerBlock.szs
+92368 a9060b42 romfs/ObjectData/GameModeHintArrow.szs
+1523768 bf514b5d romfs/ObjectData/ShineThiefPlayerBlock.szs
+2318995 7e6fbdb5 exefs/subsdk9
+1548 ceb27da6 exefs/main.npdm
