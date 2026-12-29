@@ -1,4 +1,4 @@
-18 2026-12-28
+19 2026-12-29
 138762 76034e4e romfs/CustomAudio/BombExplode.mp3
 8944 10ab4895 romfs/LayoutData/FreezeTagChaserSlot.szs
 132316 fb47ac9f romfs/LayoutData/FreezeTagIcon.szs
@@ -16,5 +16,5 @@
 982276 44b5b588 romfs/ObjectData/FreezePlayerBlock.szs
 92368 a9060b42 romfs/ObjectData/GameModeHintArrow.szs
 1523768 bf514b5d romfs/ObjectData/ShineThiefPlayerBlock.szs
-2340707 9f2b2af7 exefs/subsdk9
+2382148 480a3a27 exefs/subsdk9
 1548 ceb27da6 exefs/main.npdm
